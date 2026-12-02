@@ -1,0 +1,1 @@
+public class ApexClass_03FihnPCRr { public void m1_kIo2desv09() { System.debug('Hello, World!');} public void m2_N3KLGscW30() { System.debug('Hello, World!');} public void m3_LEJjLTsz32() { System.debug('Hello, World!');}}
