@@ -1,0 +1,1 @@
+public class ApexClass_R6cn5FQFcv { public void m1_j1nPPrJJln() { System.debug('Hello, World!');} public void m2_lr7lONhbQ5() { System.debug('Hello, World!');} public void m3_tJHDIdnUTZ() { System.debug('Hello, World!');}}
